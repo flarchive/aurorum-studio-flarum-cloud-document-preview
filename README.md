@@ -2,13 +2,15 @@
 
 > **Read-only archive of released versions of aurorum/flarum-cloud-document-preview.** Not for installation: use [Packagist](https://packagist.org/packages/aurorum/flarum-cloud-document-preview) or the [upstream repository](https://github.com/Aurorum-Studio/flarum-cloud-document-preview).
 
-**0** versions archived · Latest: [`v0.1.3`](https://github.com/flarchive/aurorum-studio-flarum-cloud-document-preview/tree/archive/v0.1.3) · License: `MIT` · Flarum: `^2.0.2`
+**3** versions archived · Latest: [`v0.1.3`](https://github.com/flarchive/aurorum-studio-flarum-cloud-document-preview/tree/archive/v0.1.3) · License: `MIT` · Flarum: `^2.0.2`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v0.1.0` | 2026-12-09 | `^2.0.2` | [Browse](https://github.com/flarchive/aurorum-studio-flarum-cloud-document-preview/tree/archive/v0.1.0) |
+| `v0.1.2` | 2026-12-13 | `^2.0.2` | [Browse](https://github.com/flarchive/aurorum-studio-flarum-cloud-document-preview/tree/archive/v0.1.2) |
+| `v0.1.3` | 2026-12-13 | `^2.0.2` | [Browse](https://github.com/flarchive/aurorum-studio-flarum-cloud-document-preview/tree/archive/v0.1.3) |
 
 Catalog entry: [packages/aurorum-studio-flarum-cloud-document-preview.json](https://github.com/flarchive/archive-index/blob/main/packages/aurorum-studio-flarum-cloud-document-preview.json)
 
